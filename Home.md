@@ -7,7 +7,7 @@
 * The user supplies the text message by editing message.txt. No blank lines allowed.
 * The script is executed from bash with command:
   php sendBulkSMS.php
-sms is sent using sendmode.com API.
+* sms is sent using sendmode.com API.
 
 Note, passwords are not shown in the code pages.
 
